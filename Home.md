@@ -1,1 +1,1 @@
-[Welcome to the getartway.app wiki!](https://github.com/baptiste-jullion/getartway.app/wiki/Documentation-Technique)
+[Documentation technique](https://github.com/baptiste-jullion/getartway.app/wiki/Documentation-Technique)
