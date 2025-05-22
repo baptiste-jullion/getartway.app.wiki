@@ -1,5 +1,3 @@
-**Documentation Technique : Artway**
-
 ![getartway app_](https://github.com/user-attachments/assets/05dd4268-6c32-41a9-82bb-1b788f2bd089)
 
 **I. Introduction**
