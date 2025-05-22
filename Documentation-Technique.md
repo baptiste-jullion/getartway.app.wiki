@@ -121,5 +121,3 @@
 *   [Documentation d'Elysia.js](https://elysiajs.com/at-glance.html)
 *   [Documentation de Prisma](https://www.prisma.io/docs)
 *   [Documentation de Mapbox](https://docs.mapbox.com/)
-
-Cette version est maintenant complète. N'hésitez pas si vous avez d'autres questions !
